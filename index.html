@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yogadharshini S — EdBytes Full Stack Internship</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23154c79'/><text x='50' y='67' font-size='55' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='700'>Y</text></svg>">
+  <meta name="description" content="EdBytes Full Stack Development Internship projects (Milestones 2 to 5) by Yogadharshini S, Computer Science and Engineering, VSB Engineering College (2028).">
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-muted: #eef3f9;
+      --ink: #17212b;
+      --ink-muted: #4b5b6b;
+      --accent: #154c79;
+      --accent-hover: #0f3a5d;
+      --border: #d5e0eb;
+      --shadow: 0 8px 24px rgba(21, 76, 121, 0.08);
+      --radius: 12px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, #103a5c 0%, #154c79 100%);
+      color: #ffffff;
+      padding: 2.25rem 1.25rem;
+      border-bottom: 4px solid #2b7bb9;
+    }
+
+    .header-inner,
+    main,
+    footer {
+      max-width: 56rem;
+      margin-inline: auto;
+    }
+
+    .site-header h1 {
+      margin: 0;
+      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 0.45rem 0 0;
+      color: #dce9f5;
+      font-size: clamp(0.95rem, 2vw, 1.05rem);
+    }
+
+    main {
+      padding: 2rem 1.25rem 2.5rem;
+    }
+
+    .intro {
+      margin: 0 0 1.5rem;
+      color: var(--ink-muted);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+      gap: 1.1rem;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      margin: 0 0 0.55rem;
+      padding: 0.2rem 0.65rem;
+      background: var(--surface-muted);
+      color: var(--accent);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .card h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1.2rem;
+      color: var(--ink);
+    }
+
+    .card p {
+      margin: 0 0 1.1rem;
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+      flex: 1 1 auto;
+    }
+
+    .btn-link {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.94rem;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-link:hover,
+    .btn-link:focus-visible {
+      background: var(--accent-hover);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+      padding: 0 1.25rem 2rem;
+    }
+
+    footer p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>EdBytes Full Stack Development Internship</h1>
+      <p class="subtitle">Yogadharshini S &bull; Computer Science and Engineering &bull; VSB Engineering College &bull; Class of 2028</p>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro">Select any milestone below to open the live project.</p>
+
+    <div class="cards">
+      <article class="card">
+        <span class="badge">Milestone 2</span>
+        <h2>Responsive Portfolio</h2>
+        <p>Two-section HTML/CSS portfolio featuring the student introduction and the LandTrace AI (AI + GIS) project card.</p>
+        <a class="btn-link" href="./Milestone_2_Responsive_Portfolio/">Open Portfolio</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">Milestone 3</span>
+        <h2>Task List Application</h2>
+        <p>Task manager with blank-input validation, individual delete actions, empty-state handling, and localStorage persistence.</p>
+        <a class="btn-link" href="./Milestone_3_Task_List_App/">Open Task List</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">Milestone 4</span>
+        <h2>Three-Question Quiz</h2>
+        <p>Interactive quiz with one question at a time, single-answer scoring guard, instant feedback, and final score out of 3.</p>
+        <a class="btn-link" href="./Milestone_4_Three_Question_Quiz/">Open Quiz</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">Milestone 5</span>
+        <h2>Four-Operation Calculator</h2>
+        <p>Calculator with explicit add, subtract, multiply, and divide functions plus blank, non-numeric, and divide-by-zero checks.</p>
+        <a class="btn-link" href="./Milestone_5_Four_Operation_Calculator/">Open Calculator</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Yogadharshini S &bull; VSB Engineering College</p>
+  </footer>
+</body>
+</html>
