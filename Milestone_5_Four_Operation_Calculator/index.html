@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four-Operation Calculator — Abishek K</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23154c79'/><text x='50' y='67' font-size='55' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='700'>=</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="calc-card">
+    <header class="calc-header">
+      <h1>Four operations</h1>
+      <p class="subtitle">Enter two numbers and choose addition, subtraction, multiplication, or division.</p>
+    </header>
+
+    <div class="inputs-grid">
+      <div class="field">
+        <label for="a">First number</label>
+        <input id="a" type="number" step="any" placeholder="e.g., 24">
+      </div>
+      <div class="field">
+        <label for="b">Second number</label>
+        <input id="b" type="number" step="any" placeholder="e.g., 6">
+      </div>
+    </div>
+
+    <div id="operations" class="operations-grid" role="group" aria-label="Arithmetic operations">
+      <button type="button" data-op="+">Add (+)</button>
+      <button type="button" data-op="-">Subtract (&minus;)</button>
+      <button type="button" data-op="*">Multiply (&times;)</button>
+      <button type="button" data-op="/">Divide (&divide;)</button>
+    </div>
+
+    <section class="result-box" aria-live="polite">
+      <p class="result-label">Result</p>
+      <p id="result" class="result-value" role="status">Enter two numbers and select an operation.</p>
+    </section>
+
+    <footer class="calc-footer">
+      <p>EdBytes Full Stack Development Internship &bull; Milestone 5</p>
+    </footer>
+  </main>
+</body>
+</html>

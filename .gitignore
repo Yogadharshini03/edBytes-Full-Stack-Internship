@@ -1,0 +1,14 @@
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+
+# Temp verification artifacts
+.chrome-tmp/
+.verify/
+
+# Environment / secrets (safety net)
+.env
+.env.*
+*.log
