@@ -2,7 +2,7 @@
 
 ## Milestone 2 — Responsive Portfolio
 - [x] Starter pack (`task-fsd-01-beginner-20261028`) inspected and kept untouched.
-- [x] Sample About text replaced with Abishek K's actual introduction (VSB Engineering College, AI & Data Science, 2028).
+- [x] Sample About text replaced with Yogadharshini S's actual introduction (VSB Engineering College, Computer Science and Engineering, 2028).
 - [x] Project card added for **LandTrace AI** explaining it as an AI + GIS-based land intelligence platform.
 - [x] Readable desktop and mobile layouts verified (`1440px`, `1280px`, `768px`, `390px`, `320px` — zero overflow).
 - [x] Complete HTML/CSS source, `README.md`, and updated `PASS-CHECKLIST.md`.

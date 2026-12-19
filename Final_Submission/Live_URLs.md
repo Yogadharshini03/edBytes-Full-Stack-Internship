@@ -18,12 +18,12 @@
 
 ## Quick Deployment Steps (Free Hosting)
 1. **GitHub Pages (recommended — zero installs):**
-   - Push `D:\EdBytes_Full_Stack_Internship` to a GitHub repository.
+   - Repository is already pushed at https://github.com/Yogadharshini03/edbytes-full-stack-internship (`main` branch).
    - Open **Settings → Pages → Build and deployment → Source: Deploy from a branch (`main` / root)**.
    - After 1–2 minutes, verify each app in a private/incognito browser window:
-     - `https://<your-username>.github.io/<repo-name>/Milestone_2_Responsive_Portfolio/`
-     - `https://<your-username>.github.io/<repo-name>/Milestone_3_Task_List_App/`
-     - `https://<your-username>.github.io/<repo-name>/Milestone_4_Three_Question_Quiz/`
-     - `https://<your-username>.github.io/<repo-name>/Milestone_5_Four_Operation_Calculator/`
+     - `https://yogadharshini03.github.io/edbytes-full-stack-internship/Milestone_2_Responsive_Portfolio/`
+     - `https://yogadharshini03.github.io/edbytes-full-stack-internship/Milestone_3_Task_List_App/`
+     - `https://yogadharshini03.github.io/edbytes-full-stack-internship/Milestone_4_Three_Question_Quiz/`
+     - `https://yogadharshini03.github.io/edbytes-full-stack-internship/Milestone_5_Four_Operation_Calculator/`
 2. **Vercel (alternative):**
    - Import your GitHub repository in https://vercel.com/new (or deploy each folder individually) and verify each generated URL in an incognito window.

@@ -1,8 +1,8 @@
 # Milestone 2: Responsive Portfolio Page
 
-**Student:** Abishek K  
+**Student:** Yogadharshini S  
 **College:** VSB Engineering College  
-**Department:** Artificial Intelligence and Data Science  
+**Department:** Computer Science and Engineering  
 **Graduation Year:** 2028  
 **EdBytes Starter Reference:** `task-fsd-01-beginner-20261028` (kept untouched)
 
@@ -10,7 +10,7 @@
 A clean, responsive two-section personal portfolio built with semantic HTML5 and CSS3 (no JavaScript required) based on the official EdBytes Milestone 2 starter pack.
 
 ## Requirements Completed
-1. Replaced sample About text with an actual introduction for **Abishek K** (VSB Engineering College, AI & Data Science, 2028).
+1. Replaced sample About text with an actual introduction for **Yogadharshini S** (VSB Engineering College, Computer Science and Engineering, 2028).
 2. Added a project card for **LandTrace AI** explaining it as an AI + GIS-based land intelligence platform.
 3. Built readable desktop and mobile layouts using CSS Grid (`repeat(auto-fit, minmax(min(100%, 240px), 1fr))`), `clamp()` fluid typography, and a mobile breakpoint at `600px`.
 4. Tested across five viewport widths (`1440px`, `1280px`, `768px`, `390px`, and `320px`) with zero horizontal overflow and zero console errors.

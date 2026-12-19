@@ -1,8 +1,8 @@
 # EdBytes Full Stack Development Internship (Milestones 2–5)
 
-**Student:** Abishek K  
+**Student:** Yogadharshini S  
 **College:** VSB Engineering College  
-**Department:** Artificial Intelligence and Data Science  
+**Department:** Computer Science and Engineering  
 **Graduation Year:** 2028
 
 ## Folder Structure

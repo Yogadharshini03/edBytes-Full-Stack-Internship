@@ -1,8 +1,8 @@
 # EdBytes Full Stack Development Internship — Final Submission Package
 
-**Student:** Abishek K  
+**Student:** Yogadharshini S  
 **College:** VSB Engineering College  
-**Department:** Artificial Intelligence and Data Science  
+**Department:** Computer Science and Engineering  
 **Graduation Year:** 2028
 
 > **Important Note on Workspace Drive:** At execution time, the `C:` drive had `0 bytes` free. To avoid any data loss or failed writes, all completed projects, verified screenshots, and this `Final_Submission` package were created and tested in `D:\EdBytes_Full_Stack_Internship`. All original starter packs (`task-fsd-01` through `task-fsd-04`) remain untouched.

@@ -5,7 +5,7 @@
 **Status:** Locally Complete & Verified
 
 ## Requirements Summary
-- Replaced placeholder About content with Abishek K's actual introduction (VSB Engineering College, Artificial Intelligence and Data Science, Class of 2028).
+- Replaced placeholder About content with Yogadharshini S's actual introduction (VSB Engineering College, Computer Science and Engineering, Class of 2028).
 - Added featured project card for **LandTrace AI**, described as an AI + GIS-based land intelligence platform.
 - Implemented responsive CSS Grid layout and mobile breakpoint (`<= 600px`) with accessible `:focus-visible` outlines.
 - Verified in headless Google Chrome at `1440×900`, `1280×800`, `768×1024`, `390×844`, and `320×640`: **0 horizontal overflow**, **0 console errors**, **0 page errors**.

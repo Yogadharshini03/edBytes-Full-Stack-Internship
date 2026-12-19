@@ -1,8 +1,8 @@
 # Milestone 4: Three-Question Quiz
 
-**Student:** Abishek K  
+**Student:** Yogadharshini S  
 **College:** VSB Engineering College  
-**Department:** Artificial Intelligence and Data Science  
+**Department:** Computer Science and Engineering  
 **Graduation Year:** 2028  
 **EdBytes Starter Reference:** `task-fsd-03-beginner-20261028` (kept untouched)
 

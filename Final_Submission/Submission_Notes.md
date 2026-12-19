@@ -5,7 +5,7 @@ Copy and paste the matching note when submitting each milestone on EdBytes. Reme
 ---
 
 ## Milestone 2 — Responsive Portfolio
-> Completed Milestone 2 using the `task-fsd-01-beginner-20261028` starter (original copy preserved untouched). Replaced the sample About text with my own introduction (Abishek K, B.Tech AI & Data Science, VSB Engineering College, Class of 2028) and added a project card for **LandTrace AI**, an AI + GIS-based land intelligence platform. Tested responsiveness across `1440px`, `1280px`, `768px`, `390px`, and `320px` with zero horizontal overflow and zero console errors. Attached desktop and mobile screenshots. **What I learned:** `minmax(min(100%, 240px), 1fr)` in CSS Grid prevents cards from overflowing narrow mobile screens.
+> Completed Milestone 2 using the `task-fsd-01-beginner-20261028` starter (original copy preserved untouched). Replaced the sample About text with my own introduction (Yogadharshini S, Computer Science and Engineering, VSB Engineering College, Class of 2028) and added a project card for **LandTrace AI**, an AI + GIS-based land intelligence platform. Tested responsiveness across `1440px`, `1280px`, `768px`, `390px`, and `320px` with zero horizontal overflow and zero console errors. Attached desktop and mobile screenshots. **What I learned:** `minmax(min(100%, 240px), 1fr)` in CSS Grid prevents cards from overflowing narrow mobile screens.
 
 ---
 
